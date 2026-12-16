@@ -1,0 +1,25 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+
+# 민감정보
+*.tfvars
+*.tfvars.json
+*.pem
+*.key
+.env
+.env.*
+.aws/
+*.tfbackend
+
+# DB 백업 및 데이터 파일 제외
+*.csv
+*.sql
+*.sql.gz
+
+# Terraform 계획 파일 (확장자 없는 이름 포함)
+tfplan
